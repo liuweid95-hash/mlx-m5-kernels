@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlx-m5-kernels"
+version = "0.1.0"
+description = "Evolutionary-tuned custom Metal GPU kernels for Apple Silicon (M5 / applegpu_g17g) on MLX"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Weida Liu" }]
+dependencies = [
+    "mlx>=0.30.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["mlx_m5_kernels*"]
